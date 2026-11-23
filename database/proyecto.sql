@@ -32,7 +32,7 @@ CREATE TABLE `administradores` (
   PRIMARY KEY (`id`),
   UNIQUE KEY `usuario` (`usuario`),
   UNIQUE KEY `uq_administradores_correo` (`correo`)
-) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -41,7 +41,7 @@ CREATE TABLE `administradores` (
 
 LOCK TABLES `administradores` WRITE;
 /*!40000 ALTER TABLE `administradores` DISABLE KEYS */;
-INSERT INTO `administradores` VALUES (1,'1094049952','$2y$10$L5tCZBUPpLKE76hF1GdiV.sikbx2hbr5B3Z8/1MCbhlKrOGRcyIUW','Edward Peñaranda','edward.spd07@gmail.com','2026-08-16 21:42:10');
+INSERT INTO `administradores` VALUES (1,'1094049952','$2y$10$L5tCZBUPpLKE76hF1GdiV.sikbx2hbr5B3Z8/1MCbhlKrOGRcyIUW','Edward Steven Peñaranda Diaz','edward.spd07@gmail.com','2026-08-16 21:42:10'),(2,'1033183603','$2y$10$Kl/jmH0BJ0ARaPYxC7QDKeTMMhs8xSXJkBvu9k9I9eUmp5htHEy6.','Juan David Betancur Castro','betancurcastrojuandavid@gmail.com','2026-11-22 22:41:26'),(3,'1091972400','$2y$10$Htq8GRMvDnUpqeLQm3qZ4.yDTnoDW3zSMtgSdHcfF7jLpmN/vjWAa','Jhostin Sneyder Garza Llanes','jhostingarza77@gmail.com','2026-11-22 22:43:21'),(4,'1092532683','$2y$10$p9CN.s8j8XeaOQ14AoNFC.WidKAN34b.zU54oHP4kVC23q9NdGm9i','Richar Albeiro Sepulveda Martinez','rasm01052007@gmail.com','2026-11-22 22:45:10');
 /*!40000 ALTER TABLE `administradores` ENABLE KEYS */;
 UNLOCK TABLES;
 
