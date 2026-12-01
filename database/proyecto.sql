@@ -199,7 +199,7 @@ DROP TABLE IF EXISTS `cooler_socket`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `cooler_socket` (
   `cooler_id` int NOT NULL,
-  `socket` enum('LGA1200','LGA1700','LGA1851','AM4','AM5') CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `socket` enum('LGA1700','LGA1851','AM4','AM5') CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   PRIMARY KEY (`cooler_id`,`socket`),
   CONSTRAINT `cooler_socket_ibfk_1` FOREIGN KEY (`cooler_id`) REFERENCES `cooler` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
@@ -211,7 +211,7 @@ CREATE TABLE `cooler_socket` (
 
 LOCK TABLES `cooler_socket` WRITE;
 /*!40000 ALTER TABLE `cooler_socket` DISABLE KEYS */;
-INSERT INTO `cooler_socket` VALUES (1,'LGA1200'),(1,'LGA1700'),(1,'LGA1851'),(1,'AM4'),(1,'AM5'),(2,'LGA1200'),(2,'LGA1700'),(2,'AM4'),(2,'AM5'),(3,'LGA1200'),(3,'LGA1700'),(3,'AM4'),(3,'AM5'),(5,'LGA1700'),(5,'LGA1851'),(5,'AM4'),(5,'AM5'),(6,'LGA1200'),(6,'LGA1700'),(6,'LGA1851'),(6,'AM4'),(6,'AM5'),(7,'LGA1200'),(7,'LGA1700'),(7,'LGA1851'),(7,'AM4'),(7,'AM5'),(8,'LGA1200'),(8,'LGA1700'),(8,'AM4'),(8,'AM5'),(9,'LGA1200'),(9,'LGA1700'),(9,'LGA1851'),(9,'AM4'),(9,'AM5'),(10,'LGA1200'),(10,'LGA1700'),(10,'LGA1851'),(10,'AM4'),(10,'AM5'),(11,'LGA1200'),(11,'LGA1700'),(11,'LGA1851'),(11,'AM4'),(11,'AM5'),(12,'AM4'),(12,'AM5'),(13,'LGA1200'),(13,'LGA1700'),(13,'AM4'),(13,'AM5'),(14,'LGA1700'),(14,'LGA1851'),(14,'AM4'),(14,'AM5'),(15,'LGA1700'),(15,'LGA1851'),(15,'AM4'),(15,'AM5'),(16,'LGA1200'),(16,'LGA1700'),(16,'LGA1851'),(16,'AM4'),(16,'AM5'),(17,'LGA1700'),(17,'LGA1851'),(17,'AM4'),(17,'AM5'),(18,'LGA1700'),(18,'LGA1851'),(18,'AM4'),(18,'AM5'),(19,'LGA1200'),(19,'LGA1700'),(19,'LGA1851'),(19,'AM4'),(19,'AM5'),(20,'LGA1700'),(20,'LGA1851'),(20,'AM4'),(20,'AM5'),(21,'LGA1200'),(21,'LGA1700'),(21,'AM4'),(21,'AM5'),(22,'LGA1700'),(22,'LGA1851'),(22,'AM4'),(22,'AM5'),(23,'LGA1700'),(23,'LGA1851'),(23,'AM4'),(23,'AM5'),(24,'LGA1700'),(24,'LGA1851'),(24,'AM4'),(24,'AM5');
+INSERT INTO `cooler_socket` VALUES (1,'LGA1700'),(1,'LGA1851'),(1,'AM4'),(1,'AM5'),(2,'LGA1700'),(2,'AM4'),(2,'AM5'),(3,'LGA1700'),(3,'AM4'),(3,'AM5'),(5,'LGA1700'),(5,'LGA1851'),(5,'AM4'),(5,'AM5'),(6,'LGA1700'),(6,'LGA1851'),(6,'AM4'),(6,'AM5'),(7,'LGA1700'),(7,'LGA1851'),(7,'AM4'),(7,'AM5'),(8,'LGA1700'),(8,'AM4'),(8,'AM5'),(9,'LGA1700'),(9,'LGA1851'),(9,'AM4'),(9,'AM5'),(10,'LGA1700'),(10,'LGA1851'),(10,'AM4'),(10,'AM5'),(11,'LGA1700'),(11,'LGA1851'),(11,'AM4'),(11,'AM5'),(12,'AM4'),(12,'AM5'),(13,'LGA1700'),(13,'AM4'),(13,'AM5'),(14,'LGA1700'),(14,'LGA1851'),(14,'AM4'),(14,'AM5'),(15,'LGA1700'),(15,'LGA1851'),(15,'AM4'),(15,'AM5'),(16,'LGA1700'),(16,'LGA1851'),(16,'AM4'),(16,'AM5'),(17,'LGA1700'),(17,'LGA1851'),(17,'AM4'),(17,'AM5'),(18,'LGA1700'),(18,'LGA1851'),(18,'AM4'),(18,'AM5'),(19,'LGA1700'),(19,'LGA1851'),(19,'AM4'),(19,'AM5'),(20,'LGA1700'),(20,'LGA1851'),(20,'AM4'),(20,'AM5'),(21,'LGA1700'),(21,'AM4'),(21,'AM5'),(22,'LGA1700'),(22,'LGA1851'),(22,'AM4'),(22,'AM5'),(23,'LGA1700'),(23,'LGA1851'),(23,'AM4'),(23,'AM5'),(24,'LGA1700'),(24,'LGA1851'),(24,'AM4'),(24,'AM5');
 /*!40000 ALTER TABLE `cooler_socket` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -226,7 +226,7 @@ CREATE TABLE `cpu` (
   `id` int NOT NULL AUTO_INCREMENT,
   `nombre` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `marca` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
-  `socket` enum('LGA1200','LGA1700','LGA1851','AM4','AM5') CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `socket` enum('LGA1700','LGA1851','AM4','AM5') CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `nucleos` int DEFAULT NULL,
   `frecuencia_ghz` decimal(3,1) DEFAULT NULL,
   `consumo_w` int NOT NULL,
@@ -385,7 +385,7 @@ CREATE TABLE `placa_madre` (
   `id` int NOT NULL AUTO_INCREMENT,
   `nombre` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `marca` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
-  `socket` enum('LGA1200','LGA1700','LGA1851','AM4','AM5') CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `socket` enum('LGA1700','LGA1851','AM4','AM5') CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `tipo_ram` enum('DDR4','DDR5') CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `factor_forma` enum('ATX','Micro-ATX','Mini-ITX') CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `precio` decimal(10,2) NOT NULL,

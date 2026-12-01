@@ -25,7 +25,7 @@
  */
 
 // Listas cerradas: deben ser idénticas a los ENUM de la base de datos.
-$sockets        = ['LGA1200', 'LGA1700', 'LGA1851', 'AM4', 'AM5'];
+$sockets        = ['LGA1700', 'LGA1851', 'AM4', 'AM5'];
 $tiposRam       = ['DDR4', 'DDR5'];
 $factoresForma  = ['ATX', 'Micro-ATX', 'Mini-ITX'];
 $certificaciones = ['Sin certificación', '80+ White', '80+ Bronze', '80+ Silver', '80+ Gold', '80+ Platinum', '80+ Titanium'];

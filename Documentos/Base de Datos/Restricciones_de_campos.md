@@ -20,7 +20,7 @@ Generado el 16 de noviembre de 2026 a partir de `config/categorias.php` y de los
 |---|---|---|---|---|
 | Nombre | `nombre` | Texto | Sí | De 2 a 100 caracteres; único en la categoría |
 | Marca | `marca` | Texto | Sí | De 2 a 50 caracteres |
-| Socket | `socket` | Lista cerrada | Sí | LGA1200, LGA1700, LGA1851, AM4, AM5 |
+| Socket | `socket` | Lista cerrada | Sí | LGA1700, LGA1851, AM4, AM5 |
 | Núcleos | `nucleos` | Número entero | Sí | Entre 1 y 128; sin decimales |
 | Frecuencia base | `frecuencia_ghz` | Número decimal | Sí | Entre 0,1 y 9,9; máximo 1 decimal |
 | Consumo | `consumo_w` | Número entero | Sí | Entre 1 y 500 W; sin decimales |
@@ -35,7 +35,7 @@ Generado el 16 de noviembre de 2026 a partir de `config/categorias.php` y de los
 |---|---|---|---|---|
 | Nombre | `nombre` | Texto | Sí | De 2 a 100 caracteres; único en la categoría |
 | Marca | `marca` | Texto | Sí | De 2 a 50 caracteres |
-| Socket | `socket` | Lista cerrada | Sí | LGA1200, LGA1700, LGA1851, AM4, AM5 |
+| Socket | `socket` | Lista cerrada | Sí | LGA1700, LGA1851, AM4, AM5 |
 | Tipo de RAM | `tipo_ram` | Lista cerrada | Sí | DDR4, DDR5 |
 | Factor de forma | `factor_forma` | Lista cerrada | Sí | ATX, Micro-ATX, Mini-ITX |
 | Precio | `precio` | Precio (decimal) | Sí | Entre 1.000 y 99.999.999,99 pesos |
@@ -117,7 +117,7 @@ Generado el 16 de noviembre de 2026 a partir de `config/categorias.php` y de los
 | Precio | `precio` | Precio (decimal) | Sí | Entre 1.000 y 99.999.999,99 pesos |
 | ASIN | `asin` | Texto | No | Exactamente 10 letras o números; se convierte a mayúsculas |
 | Descripción | `descripcion` | Texto largo | No | Máximo 2000 caracteres |
-| Sockets compatibles | tabla `cooler_socket` | Selección múltiple | Sí | Al menos uno de: LGA1200, LGA1700, LGA1851, AM4, AM5 |
+| Sockets compatibles | tabla `cooler_socket` | Selección múltiple | Sí | Al menos uno de: LGA1700, LGA1851, AM4, AM5 |
 
 ## Administradores (tabla `administradores`)
 
